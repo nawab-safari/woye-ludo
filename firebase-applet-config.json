@@ -3,8 +3,8 @@
   "appId": "1:621613066021:web:738b6e647f764ab0ac1ccc",
   "apiKey": "AIzaSyA4RdzIWvTXjZ8YLO82TJ6tJXuloavU-BQ",
   "authDomain": "woye-ludo.firebaseapp.com",
-  "firestoreDatabaseId": "",
+  "firestoreDatabaseId": "woye-ludo.firebasestorage.app",
   "storageBucket": "ninth-glider-494105-d3.firebasestorage.app",
-  "messagingSenderId": "432115156609",
-  "measurementId": ""
+  "messagingSenderId": "621613066021",
+  "measurementId": "G-MNPD12WZE6"
 }
